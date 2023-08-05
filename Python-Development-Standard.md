@@ -13,16 +13,16 @@ When naming Python functions, it is essential to choose clear and descriptive ac
 * get: To retrieve or obtain a value or data from a source.
 * set: To assign or update a value or data in a variable or object.
 * create: To generate or initialize a new object or data structure.
-* delete/remove: To eliminate or discard an item or data from a collection.
-* update/modify: To change or alter the value or state of an object.
-* calculate/compute: To perform a mathematical operation or computation.
-* validate/check: To verify the correctness or validity of data or input.
+* delete: To eliminate or discard an item or data from a collection.
+* update: To change or alter the value or state of an object.
+* calculate: To perform a mathematical operation or computation.
+* validate: To verify the correctness or validity of data or input.
 * process: To handle or manipulate data or perform a series of steps.
-* convert/transform: To change data from one form to another.
+* convert: To change data from one form to another.
 * generate: To produce or create new data or objects.
 * filter: To select or exclude specific items based on certain criteria.
 * sort: To arrange items in a specific order.
-* search/find: To look for a particular item or pattern in data.
+* find: To look for a particular item or pattern in data.
 * initialize: To set up or prepare data or objects for use.
 * parse: To extract specific information from a larger data structure.
 * display/print/show: To output data or information to the user or console.
