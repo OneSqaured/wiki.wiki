@@ -1,4 +1,4 @@
-## Setting up the development environment.
+## Setting up
 
 Please follow README at https://github.com/OneSqaured/env/blob/main/README.md to create your development environment.
 
