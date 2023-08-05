@@ -1,6 +1,6 @@
 ## Setting up
 
-Please follow README at https://github.com/OneSqaured/env/blob/main/README.md to create your development environment.
+Please follow this [README](https://github.com/OneSqaured/env/blob/main/README.md) to create your development environment.
 
 ## Development Tools
 
