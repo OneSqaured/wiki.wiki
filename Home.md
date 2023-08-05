@@ -1,1 +1,1 @@
-Welcome to the One Squared wiki! We document our coding standard, common workflow, and many other things here.
+Welcome to the One Squared wiki! Here, you will find comprehensive documentation of our coding standards, common workflows, and various other valuable resources.
